@@ -1,0 +1,60 @@
+@import "tailwindcss";
+@tailwind utilities;
+
+/* 👇 Then you define your own theme colors or design tokens */
+@theme {
+    --color-primary: #5640C8;
+    /* purple */
+    --color-accent: #F8F4FF;
+    --color-deep: #1A202C;
+    --color-bluetext: #F3F2FD;
+    --color-whitetext: #555555;
+    --color-blacktext: #404040;
+    --color-headingclr: #0D004E;
+}
+
+#crisp-chatbox {
+    display: none !important;
+}
+
+.heading {
+    font-family: "Bricolage Grotesque", sans-serif;
+}
+
+.paragraph {
+    font-family: "DM Sans", sans-serif;
+}
+
+
+
+/* Swiper Pagination Styling */
+.swiper-pagination-bullet {
+    background: #dcd3fc !important;
+    opacity: 1 !important;
+    transition: all 0.3s ease;
+}
+
+.swiper-pagination-bullet-active {
+    background: #947afd !important;
+    width: 9px !important;
+    height: 9px !important;
+    box-shadow: 0 0 8px rgba(143, 115, 253, 0.8);
+}
+
+
+
+.marquee-track {
+    display: flex;
+    width: max-content;
+    animation: marquee-bounce 60s linear infinite alternate;
+}
+
+@keyframes marquee-bounce {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
